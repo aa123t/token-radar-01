@@ -1,0 +1,6 @@
+out/
+out-repeat/
+.chrome-old/
+.chrome-profile/
+test-capture.png
+revise.cjs
