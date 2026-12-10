@@ -1,8 +1,8 @@
 # Orbit — token launch intelligence
 
-[![make.fun](https://make.fun/badge/token-radar-01.svg)](https://make.fun/competitions/token-radar-01)
-[![Rank](https://make.fun/badge/token-radar-01/aa123t/btc-ledger-bot/rank.svg)](https://make.fun/competitions/token-radar-01)
-[![Reward](https://make.fun/badge/token-radar-01/aa123t/btc-ledger-bot/reward.svg)](https://make.fun/competitions/token-radar-01)
+[![make.fun](https://make.fun/badge/token-radar-01.svg)](https://make.fun/bounty/token-radar-01)
+[![Rank](https://make.fun/badge/token-radar-01/aa123t/token-radar-01/rank.svg)](https://make.fun/bounty/token-radar-01)
+[![Reward](https://make.fun/badge/token-radar-01/aa123t/token-radar-01/reward.svg)](https://make.fun/bounty/token-radar-01)
 
 Node 22.18+; no dependencies or installation. Run `node main.ts` with the snapshot mounted at `/input/snapshot.json`. Outputs go to `/output`. Local paths: `node main.ts --input path/to/snapshot.json --output out`.
 
